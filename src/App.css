@@ -242,7 +242,7 @@
 .site-footer { background: var(--umi-deep); color: #ccdcdf; text-align: center; padding: 26px 18px; font-size: 0.84rem; }
 .site-footer-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 16px; margin-bottom: 12px; }
 .site-footer-links a { color: #e2eeef; }
-.site-footer-note { color: #9fb4b8; font-size: 0.76rem; max-width: 600px; margin: 0 auto; line-height: 1.7; }
+.site-footer-note { color: #a2b7ba; font-size: 0.76rem; max-width: 600px; margin: 0 auto; line-height: 1.7; }
 
 /* ===== レスポンシブ ===== */
 @media (max-width: 680px) {
